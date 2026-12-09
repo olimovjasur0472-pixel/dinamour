@@ -3,7 +3,7 @@
 import { makeStore } from "../lib/runtime.mjs";
 
 export default async (req) => {
-  let username = "dinamour_bot";
+  let username = "dinamourr_bot";
   try { username = (await makeStore().get("cfg/bot"))?.username || username; } catch { /* standart nom */ }
   const s = new URL(req.url).searchParams.get("s");
   const start = s && /^[A-Za-z0-9_-]{1,64}$/.test(s) ? `?start=${s}` : "";
